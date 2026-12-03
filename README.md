@@ -1,7 +1,7 @@
 <!-- Animated Top Wave Banner (capsule-render) -->
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f2937,100:38bdf8&height=210&section=header&text=Hey%2C%20I%27m%20Mukul%20Saini&fontSize=42&fontColor=f8fafc&animation=fadeIn&fontAlignY=36&desc=Python%20%E2%80%A2%20Data%20Science%20%E2%80%A2%20Machine%20Learning%20%E2%80%A2%20Full-Stack%20Web&descSize=16&descAlignY=56&descAlign=50"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f2937,100:38bdf8&height=210&section=header&text=Hey%2C%20I%27m%20Mukul%20Saini&fontSize=42&fontColor=f8fafc&animation=fadeIn&fontAlignY=36&desc=Python%20%E2%80%A2%20AI%20%26%20Voice%20Systems%20%E2%80%A2%20Data%20Science%20%E2%80%A2%20Full-Stack%20Web&descSize=16&descAlignY=56&descAlign=50"
     alt="Animated Profile Header"
     width="100%"
   />
@@ -11,9 +11,25 @@
 <p align="center">
   <a href="https://github.com/smukulsaini369090-hub">
     <img
-      src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=Python+%26+Machine+Learning+Engineer;Data+Science%2C+Analytics+%26+Model+Pipelines;Full-Stack+Web+Developer+(JS+%7C+Streamlit+%7C+Firebase);Building+Fast%2C+Clean+%26+Automated+Systems"
+      src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=740&lines=AI+Prompt+Engineer+%26+Systems+Developer;Voice+OS+Architecture+(Gemini+Live+%2B+MCP+%2B+ONNX);Python%2C+Machine+Learning+%26+Data+Science+Pipelines;Full-Stack+Web+%26+Android+Automation"
       alt="Typing SVG Tagline"
     />
+  </a>
+</p>
+
+<!-- Verified Contact & Showcase Links -->
+<p align="center">
+  <a href="https://mukul-portfolio-ruddy.vercel.app">
+    <img src="https://img.shields.io/badge/Portfolio-mukul--portfolio-0A7EA4?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/mukul-saini-aa922336b">
+    <img src="https://img.shields.io/badge/LinkedIn-Mukul%20Saini-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:smukulsaini369090@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://github.com/smukulsaini369090-hub/OMNI-VOICE/releases/tag/v2.5.0">
+    <img src="https://img.shields.io/badge/Flagship%20Release-OMNI--VOICE%20v2.5.0-2EA043?style=for-the-badge&logo=github&logoColor=white" alt="OMNI-VOICE v2.5.0 Release" />
   </a>
 </p>
 
@@ -21,9 +37,20 @@
 
 ### About Me
 
-- **Focus Areas:** Python Engineering, Data Science, Machine Learning & Full-Stack Web Development
-- **Tooling & Workflows:** Exploratory analytics with Pandas/NumPy, interactive ML apps with Streamlit, and modern cloud deployment on Firebase & Vercel
-- **Profile Automation:** Daily GitHub contribution snake & real-time telemetry powered by GitHub Actions
+- **Focus Areas:** Real-Time Voice AI Systems, Python Engineering, Machine Learning, Data Science & Full-Stack Web
+- **Flagship Work:** Built [**OMNI-VOICE (`v2.5.0`)**](https://github.com/smukulsaini369090-hub/OMNI-VOICE) — a sub-800ms cross-platform voice OS controller combining Gemini Live Speech-to-Speech, local ONNX barge-in, universal MCP tools, and a 3-tier zero-trust security sandbox
+- **Stack & Automation:** Exploratory analytics with Pandas/NumPy, interactive ML interfaces in Streamlit, cloud deployments on Firebase & Vercel, and daily GitHub Actions pipelines
+
+---
+
+### Featured Projects
+
+| Project | Stack | Highlights & Live Links |
+| :--- | :--- | :--- |
+| [**OMNI-VOICE**](https://github.com/smukulsaini369090-hub/OMNI-VOICE) | `Python` · `FastAPI` · `Kotlin` · `MCP` | Sub-800ms hands-free Voice OS Controller with Gemini Live S2S, Ollama offline fallback, 21 universal tools across Windows/Android, encrypted DPAPI vault & 591 automated tests. [**Download `v2.5.0` Release**](https://github.com/smukulsaini369090-hub/OMNI-VOICE/releases/tag/v2.5.0) |
+| [**MAX-AI-ANDROID**](https://github.com/smukulsaini369090-hub/MAX-AI-ANDROID) | `Android` · `AI` · `Web` | 100% offline, system-level autonomous AI assistant executing complex UI tasks, macros, and hands-free device controls with zero-cloud privacy. [**Live Showcase**](https://max-ai-web.web.app/) |
+| [**viceclip-studio**](https://github.com/smukulsaini369090-hub/viceclip-studio) | `Python` · `GPU` · `NVENC` | Local-first AI viral video clipping studio for YouTube Shorts & TikTok with hardware-accelerated NVENC 60fps export on consumer GPUs. [**Live App**](https://viceclip-studio.vercel.app) |
+| [**AI-CHATBOT**](https://github.com/smukulsaini369090-hub/AI-CHATBOT) | `Python` · `Streamlit` · `Gemini SDK` | Lightweight interactive web-based conversational assistant built with Python, Streamlit, and Google Gemini AI SDK with context-aware dialogue. [**Live Demo**](https://ai-chatbot-gxfjubgh8wlywvyua6turi.streamlit.app/) |
 
 ---
 
