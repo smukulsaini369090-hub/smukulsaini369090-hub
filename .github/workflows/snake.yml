@@ -36,12 +36,13 @@ jobs:
           python3 .github/scripts/generate_profile_cards.py \
             --username "${{ github.repository_owner }}" \
             --display-name "Mukul Saini" \
-            --out-dir dist
+            --out-dir profile-dist
+          cp dist/*.svg profile-dist/
 
       - name: Deploy generated profile SVGs to output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
-          build_dir: dist
+          build_dir: profile-dist
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
