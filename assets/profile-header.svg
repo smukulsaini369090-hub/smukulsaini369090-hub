@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" role="img" aria-label="Animated Profile Header - Hey, I'm Mukul Saini">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117" />
+      <stop offset="52%" stop-color="#131c2e" />
+      <stop offset="100%" stop-color="#16324f" />
+    </linearGradient>
+    <linearGradient id="waveBack" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1f2937" stop-opacity="0.55" />
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0.30" />
+    </linearGradient>
+    <linearGradient id="waveFront" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.32" />
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.48" />
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0.36" />
+    </linearGradient>
+    <radialGradient id="topGlow" cx="50%" cy="38%" r="55%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22" />
+      <stop offset="60%" stop-color="#818cf8" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0" />
+    </radialGradient>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="1200" height="220" rx="14" />
+    </clipPath>
+    <style>
+      .title {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Ubuntu, sans-serif;
+        font-size: 44px;
+        font-weight: 800;
+        fill: #f8fafc;
+        letter-spacing: -0.5px;
+      }
+      .subtitle {
+        font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+        font-size: 17px;
+        font-weight: 500;
+        fill: #cbd5e1;
+      }
+      .accent {
+        fill: #38bdf8;
+      }
+      .wave1 {
+        animation: driftWave1 9s ease-in-out infinite alternate;
+      }
+      .wave2 {
+        animation: driftWave2 6.5s ease-in-out infinite alternate;
+      }
+      .bar1 { animation: eqPulse 1.4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+      .bar2 { animation: eqPulse 1.1s ease-in-out 0.2s infinite; transform-box: fill-box; transform-origin: center; }
+      .bar3 { animation: eqPulse 1.3s ease-in-out 0.4s infinite; transform-box: fill-box; transform-origin: center; }
+      .fadeTitle { animation: fadeUp 0.9s ease-out both; }
+      .fadeSub { animation: fadeUp 1.2s ease-out both; }
+      @keyframes driftWave1 {
+        from { transform: translateX(0px); }
+        to { transform: translateX(-140px); }
+      }
+      @keyframes driftWave2 {
+        from { transform: translateX(-90px); }
+        to { transform: translateX(40px); }
+      }
+      @keyframes eqPulse {
+        0%, 100% { transform: scaleY(0.55); opacity: 0.65; }
+        50% { transform: scaleY(1.15); opacity: 1.0; }
+      }
+      @keyframes fadeUp {
+        from { opacity: 0; transform: translateY(8px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .wave1, .wave2, .bar1, .bar2, .bar3, .fadeTitle, .fadeSub {
+          animation: none;
+        }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect x="0" y="0" width="1200" height="220" fill="url(#bgGrad)" />
+    <ellipse cx="600" cy="82" rx="460" ry="110" fill="url(#topGlow)" />
+
+    <path class="wave1" fill="url(#waveBack)" d="M0,148 C180,108 320,188 520,148 C720,108 880,188 1080,146 C1220,118 1300,152 1400,142 L1400,230 L0,230 Z" />
+    <path class="wave2" fill="url(#waveFront)" d="M-80,164 C140,202 300,126 520,166 C740,204 910,128 1120,164 C1240,184 1340,154 1420,166 L1420,230 L-80,230 Z" />
+
+    <!-- Subtle acoustic equalizer motif left & right -->
+    <g fill="#38bdf8">
+      <rect class="bar1" x="150" y="72" width="5" height="26" rx="2.5" />
+      <rect class="bar2" x="163" y="62" width="5" height="46" rx="2.5" />
+      <rect class="bar3" x="176" y="70" width="5" height="30" rx="2.5" />
+      <rect class="bar3" x="1019" y="70" width="5" height="30" rx="2.5" />
+      <rect class="bar2" x="1032" y="62" width="5" height="46" rx="2.5" />
+      <rect class="bar1" x="1045" y="72" width="5" height="26" rx="2.5" />
+    </g>
+
+    <g class="fadeTitle">
+      <text x="600" y="92" text-anchor="middle" dominant-baseline="middle" class="title">Hey, I&#39;m Mukul Saini</text>
+    </g>
+    <g class="fadeSub">
+      <text x="600" y="136" text-anchor="middle" dominant-baseline="middle" class="subtitle">
+        Python <tspan class="accent">&#x2022;</tspan> AI &amp; Voice Systems <tspan class="accent">&#x2022;</tspan> Data Science <tspan class="accent">&#x2022;</tspan> Full-Stack Web
+      </text>
+    </g>
+
+    <rect x="0.5" y="0.5" width="1199" height="219" rx="14" fill="none" stroke="#1e293b" stroke-width="1" />
+  </g>
+</svg>

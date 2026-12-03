@@ -16,6 +16,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
       - name: Generate GitHub contribution snake SVGs (dark & light)
         uses: Platane/snk@v3
         with:
@@ -26,7 +29,16 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Deploy generated snake SVGs to output branch
+      - name: Generate live GitHub stats & language SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 .github/scripts/generate_profile_cards.py \
+            --username "${{ github.repository_owner }}" \
+            --display-name "Mukul Saini" \
+            --out-dir dist
+
+      - name: Deploy generated profile SVGs to output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output

@@ -1,7 +1,7 @@
-<!-- Animated Top Wave Banner (capsule-render) -->
+<!-- Animated Top Wave Banner (Self-hosted SVG) -->
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f2937,100:38bdf8&height=210&section=header&text=Hey%2C%20I%27m%20Mukul%20Saini&fontSize=42&fontColor=f8fafc&animation=fadeIn&fontAlignY=36&desc=Python%20%E2%80%A2%20AI%20%26%20Voice%20Systems%20%E2%80%A2%20Data%20Science%20%E2%80%A2%20Full-Stack%20Web&descSize=16&descAlignY=56&descAlign=50"
+    src="assets/profile-header.svg"
     alt="Animated Profile Header"
     width="100%"
   />
@@ -28,8 +28,8 @@
   <a href="mailto:smukulsaini369090@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://github.com/smukulsaini369090-hub/OMNI-VOICE/releases/tag/v2.5.0">
-    <img src="https://img.shields.io/badge/Flagship%20Release-OMNI--VOICE%20v2.5.0-2EA043?style=for-the-badge&logo=github&logoColor=white" alt="OMNI-VOICE v2.5.0 Release" />
+  <a href="https://github.com/smukulsaini369090-hub/OMNI-VOICE/releases/tag/v2.5.1">
+    <img src="https://img.shields.io/badge/Flagship%20Release-OMNI--VOICE%20v2.5.1-2EA043?style=for-the-badge&logo=github&logoColor=white" alt="OMNI-VOICE v2.5.1 Release" />
   </a>
 </p>
 
@@ -38,7 +38,7 @@
 ### About Me
 
 - **Focus Areas:** Real-Time Voice AI Systems, Python Engineering, Machine Learning, Data Science & Full-Stack Web
-- **Flagship Work:** Built [**OMNI-VOICE (`v2.5.0`)**](https://github.com/smukulsaini369090-hub/OMNI-VOICE) — a sub-800ms cross-platform voice OS controller combining Gemini Live Speech-to-Speech, local ONNX barge-in, universal MCP tools, and a 3-tier zero-trust security sandbox
+- **Flagship Work:** Built [**OMNI-VOICE (`v2.5.1`)**](https://github.com/smukulsaini369090-hub/OMNI-VOICE) — a sub-800ms cross-platform voice OS controller combining Gemini Live Speech-to-Speech, local ONNX barge-in, universal MCP tools, Android spoke + auto-porting audio, and a 3-tier zero-trust security sandbox
 - **Stack & Automation:** Exploratory analytics with Pandas/NumPy, interactive ML interfaces in Streamlit, cloud deployments on Firebase & Vercel, and daily GitHub Actions pipelines
 
 ---
@@ -47,7 +47,7 @@
 
 | Project | Stack | Highlights & Live Links |
 | :--- | :--- | :--- |
-| [**OMNI-VOICE**](https://github.com/smukulsaini369090-hub/OMNI-VOICE) | `Python` · `FastAPI` · `Kotlin` · `MCP` | Sub-800ms hands-free Voice OS Controller with Gemini Live S2S, Ollama offline fallback, 21 universal tools across Windows/Android, encrypted DPAPI vault & 591 automated tests. [**Download `v2.5.0` Release**](https://github.com/smukulsaini369090-hub/OMNI-VOICE/releases/tag/v2.5.0) |
+| [**OMNI-VOICE**](https://github.com/smukulsaini369090-hub/OMNI-VOICE) | `Python` · `FastAPI` · `Kotlin` · `MCP` | Sub-800ms hands-free Voice OS Controller with Gemini Live S2S, Ollama offline fallback, zero-CLI Windows launcher & auto-porting Android companion APK, 21 universal MCP tools, encrypted DPAPI vault & 602 automated tests. [**Download `v2.5.1` Release**](https://github.com/smukulsaini369090-hub/OMNI-VOICE/releases/tag/v2.5.1) |
 | [**MAX-AI-ANDROID**](https://github.com/smukulsaini369090-hub/MAX-AI-ANDROID) | `Android` · `AI` · `Web` | 100% offline, system-level autonomous AI assistant executing complex UI tasks, macros, and hands-free device controls with zero-cloud privacy. [**Live Showcase**](https://max-ai-web.web.app/) |
 | [**viceclip-studio**](https://github.com/smukulsaini369090-hub/viceclip-studio) | `Python` · `GPU` · `NVENC` | Local-first AI viral video clipping studio for YouTube Shorts & TikTok with hardware-accelerated NVENC 60fps export on consumer GPUs. [**Live App**](https://viceclip-studio.vercel.app) |
 | [**AI-CHATBOT**](https://github.com/smukulsaini369090-hub/AI-CHATBOT) | `Python` · `Streamlit` · `Gemini SDK` | Lightweight interactive web-based conversational assistant built with Python, Streamlit, and Google Gemini AI SDK with context-aware dialogue. [**Live Demo**](https://ai-chatbot-gxfjubgh8wlywvyua6turi.streamlit.app/) |
@@ -75,13 +75,13 @@
 
 <p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=smukulsaini369090-hub&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=7aa2f7&text_color=c0caf5&rank_icon=github"
+    src="https://raw.githubusercontent.com/smukulsaini369090-hub/smukulsaini369090-hub/output/github-stats.svg"
     alt="GitHub Stats"
     height="185"
   />
   &nbsp;
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=smukulsaini369090-hub&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=c0caf5"
+    src="https://raw.githubusercontent.com/smukulsaini369090-hub/smukulsaini369090-hub/output/top-langs.svg"
     alt="Top Languages"
     height="185"
   />
@@ -128,10 +128,10 @@
   </picture>
 </p>
 
-<!-- Animated Footer Wave (capsule-render) -->
+<!-- Animated Footer Wave (Self-hosted SVG) -->
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:38bdf8,50:1f2937,100:0d1117&height=110&section=footer"
+    src="assets/profile-footer.svg"
     alt="Animated Profile Footer"
     width="100%"
   />

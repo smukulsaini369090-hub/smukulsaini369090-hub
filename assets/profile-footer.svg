@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="110" viewBox="0 0 1200 110" role="img" aria-label="Animated Profile Footer">
+  <defs>
+    <linearGradient id="footBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0d1117" />
+      <stop offset="50%" stop-color="#131c2e" />
+      <stop offset="100%" stop-color="#0d1117" />
+    </linearGradient>
+    <linearGradient id="footWave" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.34" />
+      <stop offset="50%" stop-color="#818cf8" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0.34" />
+    </linearGradient>
+    <clipPath id="footClip">
+      <rect x="0" y="0" width="1200" height="110" rx="14" />
+    </clipPath>
+    <style>
+      .fw { animation: fDrift 8s ease-in-out infinite alternate; }
+      @keyframes fDrift {
+        from { transform: translateX(0px); }
+        to { transform: translateX(-110px); }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .fw { animation: none; }
+      }
+    </style>
+  </defs>
+  <g clip-path="url(#footClip)">
+    <rect x="0" y="0" width="1200" height="110" fill="url(#footBg)" />
+    <path class="fw" fill="url(#footWave)" d="M0,48 C190,14 380,82 580,46 C780,10 980,78 1220,40 L1380,40 L1380,120 L0,120 Z" />
+    <rect x="0.5" y="0.5" width="1199" height="109" rx="14" fill="none" stroke="#1e293b" stroke-width="1" />
+  </g>
+</svg>
