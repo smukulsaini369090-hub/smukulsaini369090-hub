@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" role="img" aria-label="Most Used Languages">
+  <defs>
+    <clipPath id="barClip">
+      <rect x="24" y="60" width="447" height="10" rx="5" />
+    </clipPath>
+    <style>
+      .h { font: 700 17px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #38bdf8; }
+      .sub { font: 500 11px "SFMono-Regular", Consolas, monospace; fill: #64748b; }
+      .lang { font: 600 12.5px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #c0caf5; }
+      .pct { font: 500 12px "SFMono-Regular", Consolas, monospace; fill: #94a3b8; }
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="494" height="194" rx="10" fill="#0d1117" stroke="#1e293b" />
+  <text x="24" y="34" class="h">Most Used Languages</text>
+  <text x="24" y="48" class="sub">ACROSS OWNED PUBLIC REPOSITORIES</text>
+  <g clip-path="url(#barClip)">
+    <rect x="24" y="60" width="447" height="10" fill="#1e293b" />
+    <rect x="24.00" y="60" width="220.63" height="10" fill="#3572A5" /><rect x="244.63" y="60" width="117.77" height="10" fill="#A97BFF" /><rect x="362.40" y="60" width="76.55" height="10" fill="#3178c6" /><rect x="438.95" y="60" width="22.07" height="10" fill="#e34c26" /><rect x="461.02" y="60" width="4.60" height="10" fill="#7355dd" /><rect x="465.62" y="60" width="3.31" height="10" fill="#012456" /><rect x="468.93" y="60" width="0.68" height="10" fill="#663399" /><rect x="469.61" y="60" width="1.39" height="10" fill="#f1e05a" />
+  </g>
+  <circle cx="28" cy="92" r="5" fill="#3572A5" stroke="#334155" stroke-width="0.8" /><text x="40" y="96" class="lang">Python <tspan class="pct">49.36%</tspan></text><circle cx="258" cy="92" r="5" fill="#A97BFF" stroke="#334155" stroke-width="0.8" /><text x="270" y="96" class="lang">Kotlin <tspan class="pct">26.35%</tspan></text><circle cx="28" cy="116" r="5" fill="#3178c6" stroke="#334155" stroke-width="0.8" /><text x="40" y="120" class="lang">TypeScript <tspan class="pct">17.13%</tspan></text><circle cx="258" cy="116" r="5" fill="#e34c26" stroke="#334155" stroke-width="0.8" /><text x="270" y="120" class="lang">HTML <tspan class="pct">4.94%</tspan></text><circle cx="28" cy="140" r="5" fill="#7355dd" stroke="#334155" stroke-width="0.8" /><text x="40" y="144" class="lang">C# <tspan class="pct">1.03%</tspan></text><circle cx="258" cy="140" r="5" fill="#012456" stroke="#334155" stroke-width="0.8" /><text x="270" y="144" class="lang">PowerShell <tspan class="pct">0.74%</tspan></text><circle cx="28" cy="164" r="5" fill="#663399" stroke="#334155" stroke-width="0.8" /><text x="40" y="168" class="lang">CSS <tspan class="pct">0.15%</tspan></text><circle cx="258" cy="164" r="5" fill="#f1e05a" stroke="#334155" stroke-width="0.8" /><text x="270" y="168" class="lang">JavaScript <tspan class="pct">0.06%</tspan></text>
+</svg>
