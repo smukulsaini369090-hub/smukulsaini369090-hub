@@ -11,7 +11,7 @@
 <p align="center">
   <a href="https://github.com/smukulsaini369090-hub">
     <img
-      src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=740&lines=AI+Prompt+Engineer+%26+Systems+Developer;Voice+OS+Architecture+(Gemini+Live+%2B+MCP+%2B+ONNX);Python%2C+Machine+Learning+%26+Data+Science+Pipelines;Full-Stack+Web+%26+Android+Automation"
+      src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=740&lines=AI+Systems+Engineer+%26+Voice%2FEdge+Architect;Voice+OS+Architecture+(Gemini+Live+%2B+MCP+%2B+ONNX);Android+Accessibility+RPA+%26+Consumer-GPU+Media+Pipelines;Offline-First+Civic+PWAs+%26+Deterministic+Guardrails"
       alt="Typing SVG Tagline"
     />
   </a>
@@ -20,16 +20,16 @@
 <!-- Verified Contact & Showcase Links -->
 <p align="center">
   <a href="https://mukul-portfolio-ruddy.vercel.app">
-    <img src="https://img.shields.io/badge/Portfolio-mukul--portfolio-0A7EA4?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Portfolio-Spatial%203D-0A7EA4?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
-  <a href="https://www.linkedin.com/in/mukul-saini-aa922336b">
-    <img src="https://img.shields.io/badge/LinkedIn-Mukul%20Saini-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  <a href="https://www.linkedin.com/in/buildwithmukul">
+    <img src="https://img.shields.io/badge/LinkedIn-buildwithmukul-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:smukulsaini369090@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://github.com/smukulsaini369090-hub/OMNI-VOICE/releases/tag/v2.5.1">
-    <img src="https://img.shields.io/badge/Flagship%20Release-OMNI--VOICE%20v2.5.1-2EA043?style=for-the-badge&logo=github&logoColor=white" alt="OMNI-VOICE v2.5.1 Release" />
+  <a href="https://github.com/smukulsaini369090-hub/OMNI-VOICE/releases/tag/v2.7.1">
+    <img src="https://img.shields.io/badge/Flagship%20Release-OMNI--VOICE%20v2.7.1-2EA043?style=for-the-badge&logo=github&logoColor=white" alt="OMNI-VOICE v2.7.1 Release" />
   </a>
 </p>
 
@@ -37,9 +37,9 @@
 
 ### About Me
 
-- **Focus Areas:** Real-Time Voice AI Systems, Python Engineering, Machine Learning, Data Science & Full-Stack Web
-- **Flagship Work:** Built [**OMNI-VOICE (`v2.5.1`)**](https://github.com/smukulsaini369090-hub/OMNI-VOICE) — a sub-800ms cross-platform voice OS controller combining Gemini Live Speech-to-Speech, local ONNX barge-in, universal MCP tools, Android spoke + auto-porting audio, and a 3-tier zero-trust security sandbox
-- **Stack & Automation:** Exploratory analytics with Pandas/NumPy, interactive ML interfaces in Streamlit, cloud deployments on Firebase & Vercel, and daily GitHub Actions pipelines
+- **Focus Areas:** Real-Time Voice AI Systems, Cross-Platform MCP Automation, Privacy-First Android Agents, Consumer-GPU Video Pipelines & Offline-Resilient PWAs
+- **Flagship Work:** Built [**OMNI-VOICE (`v2.7.1`)**](https://github.com/smukulsaini369090-hub/OMNI-VOICE) — a sub-800ms cross-platform voice OS controller combining Gemini Live Speech-to-Speech, `<100ms` local ONNX barge-in, 21 universal MCP (`2025-03-26`) tools + 5 built-in Hub tools, Android TLS 1.3 reverse mesh, and a deterministic 3-tier security sandbox
+- **Stack & Guardrails:** Python 3.12 (`FastAPI`, `uv`), Kotlin (`Jetpack Compose`, `SQLCipher`, `Hilt`), Next.js 16 / React 19 / TypeScript, ONNX Runtime, CUDA / FFmpeg NVENC, and deterministic PII & prompt-injection defenses
 
 ---
 
@@ -47,10 +47,12 @@
 
 | Project | Stack | Highlights & Live Links |
 | :--- | :--- | :--- |
-| [**OMNI-VOICE**](https://github.com/smukulsaini369090-hub/OMNI-VOICE) | `Python` · `FastAPI` · `Kotlin` · `MCP` | Sub-800ms hands-free Voice OS Controller with Gemini Live S2S, Ollama offline fallback, zero-CLI Windows launcher & auto-porting Android companion APK, 21 universal MCP tools, encrypted DPAPI vault & 602 automated tests. [**Download `v2.5.1` Release**](https://github.com/smukulsaini369090-hub/OMNI-VOICE/releases/tag/v2.5.1) |
-| [**MAX-AI-ANDROID**](https://github.com/smukulsaini369090-hub/MAX-AI-ANDROID) | `Android` · `AI` · `Web` | 100% offline, system-level autonomous AI assistant executing complex UI tasks, macros, and hands-free device controls with zero-cloud privacy. [**Live Showcase**](https://max-ai-web.web.app/) |
-| [**viceclip-studio**](https://github.com/smukulsaini369090-hub/viceclip-studio) | `Python` · `GPU` · `NVENC` | Local-first AI viral video clipping studio for YouTube Shorts & TikTok with hardware-accelerated NVENC 60fps export on consumer GPUs. [**Live App**](https://viceclip-studio.vercel.app) |
-| [**AI-CHATBOT**](https://github.com/smukulsaini369090-hub/AI-CHATBOT) | `Python` · `Streamlit` · `Gemini SDK` | Lightweight interactive web-based conversational assistant built with Python, Streamlit, and Google Gemini AI SDK with context-aware dialogue. [**Live Demo**](https://ai-chatbot-gxfjubgh8wlywvyua6turi.streamlit.app/) |
+| [**OMNI-VOICE**](https://github.com/smukulsaini369090-hub/OMNI-VOICE) | `Python` · `FastAPI` · `Kotlin` · `MCP` | Sub-800ms hands-free Voice OS Controller with Gemini Live S2S, `OfflineCircuitBreaker` (`faster-whisper` + `Ollama` + `Piper`), 21 universal MCP tools, WinRT OCR word-click, Android companion APK, encrypted DPAPI vault & 3-tier PolicyEngine. [**Live Portal**](https://omni-voice-seven.vercel.app/) · [**Release `v2.7.1`**](https://github.com/smukulsaini369090-hub/OMNI-VOICE/releases/tag/v2.7.1) |
+| [**JARVIS / MAX AI**](https://github.com/smukulsaini369090-hub/JARVIS) | `Kotlin` · `Compose` · `SQLCipher` · `NDK` | Privacy-first Android 10+ autonomous Accessibility RPA engine with compiled-regex PII masking, Financial No-Go Zones, coroutine HITL safety overlay, 4-stage self-healing UI gestures & 16KB-aligned per-ABI APKs (`111.6 MiB` ARM64). [**APK Portal**](https://jarvis-maxai.vercel.app) · [**Release `v1.0.6`**](https://github.com/smukulsaini369090-hub/JARVIS/releases/tag/v1.0.6) |
+| [**viceclip-studio**](https://github.com/smukulsaini369090-hub/viceclip-studio) | `Python` · `CUDA` · `NVENC` · `Next.js` | Local-first AI viral video clipping studio hitting 60fps 1080×1920 NVIDIA NVENC export within a strict 6 GB RTX 3050 VRAM ceiling, 2-pass `-14.0 LUFS` mastering & single-port Windows `.exe` installer. [**Live Portal**](https://viceclip-studio.vercel.app) · [**Release `v1.2.0`**](https://github.com/smukulsaini369090-hub/viceclip-studio/releases/tag/v1.2.0) |
+| [**LokSaathi (लोकसाथी)**](https://github.com/smukulsaini369090-hub/LokSaathi) | `Next.js 16` · `TypeScript` · `Orama` · `PWA` | Bilingual (Hindi/English), offline-first civic welfare PWA indexing 519 verified government schemes at `₹0` infra cost with deterministic eligibility rules, 32 fake-scheme redirects, Canvas PII blur & 139 Vitest tests. [**Live PWA**](https://lok-saathi.vercel.app) |
+| [**Spatial 3D Portfolio**](https://github.com/smukulsaini369090-hub/mukul-portfolio) | `Three.js` · `Tailwind` · `WebGL` | Interactive Spatial 3D portfolio featuring live Three.js backdrop, multi-accent CSS token switcher, and verified architecture proofs. [**Live Site**](https://mukul-portfolio-ruddy.vercel.app) |
+| [**AI-CHATBOT**](https://github.com/smukulsaini369090-hub/AI-CHATBOT) | `Python` · `Streamlit` · `Gemini SDK` | Lightweight interactive web-based conversational assistant built with Python, Streamlit, and Google GenAI SDK with custom glass UI and search grounding. [**Live Demo**](https://ai-chatbot-gxfjubgh8wlywvyua6turi.streamlit.app/) |
 
 ---
 
@@ -58,13 +60,12 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/NVIDIA_CUDA-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="CUDA" />
   <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111827" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Firebase-DD2C00?style=for-the-badge&logo=firebase&logoColor=white" alt="Firebase" />
   <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
 </p>
