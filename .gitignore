@@ -1,0 +1,21 @@
+# Generated SVG Build Outputs
+dist/
+profile-dist/
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Python Caches & Virtualenvs
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# OS Artifacts
+.DS_Store
+Thumbs.db
+*.log

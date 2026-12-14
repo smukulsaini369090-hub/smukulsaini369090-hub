@@ -28,31 +28,79 @@
   <a href="mailto:smukulsaini369090@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://github.com/smukulsaini369090-hub/OMNI-VOICE/releases/tag/v2.7.1">
-    <img src="https://img.shields.io/badge/Flagship%20Release-OMNI--VOICE%20v2.7.1-2EA043?style=for-the-badge&logo=github&logoColor=white" alt="OMNI-VOICE v2.7.1 Release" />
+  <a href="https://github.com/smukulsaini369090-hub/OMNI-VOICE/releases/tag/v2.8.1">
+    <img src="https://img.shields.io/badge/Flagship%20Release-OMNI--VOICE%20v2.8.1-2EA043?style=for-the-badge&logo=github&logoColor=white" alt="OMNI-VOICE v2.8.1 Release" />
   </a>
 </p>
 
 ---
 
-### About Me
+### Project Overview & Engineering Focus
 
 - **Focus Areas:** Real-Time Voice AI Systems, Cross-Platform MCP Automation, Privacy-First Android Agents, Consumer-GPU Video Pipelines & Offline-Resilient PWAs
-- **Flagship Work:** Built [**OMNI-VOICE (`v2.7.1`)**](https://github.com/smukulsaini369090-hub/OMNI-VOICE) — a sub-800ms cross-platform voice OS controller combining Gemini Live Speech-to-Speech, `<100ms` local ONNX barge-in, 21 universal MCP (`2025-03-26`) tools + 5 built-in Hub tools, Android TLS 1.3 reverse mesh, and a deterministic 3-tier security sandbox
-- **Stack & Guardrails:** Python 3.12 (`FastAPI`, `uv`), Kotlin (`Jetpack Compose`, `SQLCipher`, `Hilt`), Next.js 16 / React 19 / TypeScript, ONNX Runtime, CUDA / FFmpeg NVENC, and deterministic PII & prompt-injection defenses
+- **AI Crawler Master Index:** See [`llms.txt`](./llms.txt) for a structured `llmstxt.org` directory covering all 8 engineering repositories and this automated GitHub profile workflow.
+- **Flagship Work:** Built [**OMNI-VOICE**](https://github.com/smukulsaini369090-hub/OMNI-VOICE) (`v2.8.1`) — a sub-800ms cross-platform voice OS controller combining Gemini Live Speech-to-Speech, `<100ms` local ONNX barge-in, 21 universal MCP (`2025-03-26`) tools + 5 built-in Hub tools, Android TLS 1.3 reverse mesh, and a deterministic 3-tier security sandbox.
 
 ---
 
-### Featured Projects
+### Featured Repositories (All 8 Projects)
 
 | Project | Stack | Highlights & Live Links |
 | :--- | :--- | :--- |
-| [**OMNI-VOICE**](https://github.com/smukulsaini369090-hub/OMNI-VOICE) | `Python` · `FastAPI` · `Kotlin` · `MCP` | Sub-800ms hands-free Voice OS Controller with Gemini Live S2S, `OfflineCircuitBreaker` (`faster-whisper` + `Ollama` + `Piper`), 21 universal MCP tools, WinRT OCR word-click, Android companion APK, encrypted DPAPI vault & 3-tier PolicyEngine. [**Live Portal**](https://omni-voice-seven.vercel.app/) · [**Release `v2.7.1`**](https://github.com/smukulsaini369090-hub/OMNI-VOICE/releases/tag/v2.7.1) |
+| [**OMNI-VOICE**](https://github.com/smukulsaini369090-hub/OMNI-VOICE) | `Python` · `FastAPI` · `Kotlin` · `MCP` | Sub-800ms hands-free Voice OS Controller with Gemini Live S2S, `OfflineCircuitBreaker` (`faster-whisper` + `Ollama` + `Piper` / Kokoro), 21 universal MCP tools, WinRT OCR word-click, Android companion APK, DPAPI vault & 3-tier PolicyEngine. [**Live Portal**](https://omni-voice-seven.vercel.app/) · [**Release `v2.8.1`**](https://github.com/smukulsaini369090-hub/OMNI-VOICE/releases/tag/v2.8.1) |
 | [**JARVIS / MAX AI**](https://github.com/smukulsaini369090-hub/JARVIS) | `Kotlin` · `Compose` · `SQLCipher` · `NDK` | Privacy-first Android 10+ autonomous Accessibility RPA engine with compiled-regex PII masking, Financial No-Go Zones, coroutine HITL safety overlay, 4-stage self-healing UI gestures & 16KB-aligned per-ABI APKs (`111.6 MiB` ARM64). [**APK Portal**](https://jarvis-maxai.vercel.app) · [**Release `v1.0.6`**](https://github.com/smukulsaini369090-hub/JARVIS/releases/tag/v1.0.6) |
 | [**viceclip-studio**](https://github.com/smukulsaini369090-hub/viceclip-studio) | `Python` · `CUDA` · `NVENC` · `Next.js` | Local-first AI viral video clipping studio hitting 60fps 1080×1920 NVIDIA NVENC export within a strict 6 GB RTX 3050 VRAM ceiling, 2-pass `-14.0 LUFS` mastering & single-port Windows `.exe` installer. [**Live Portal**](https://viceclip-studio.vercel.app) · [**Release `v1.2.0`**](https://github.com/smukulsaini369090-hub/viceclip-studio/releases/tag/v1.2.0) |
 | [**LokSaathi (लोकसाथी)**](https://github.com/smukulsaini369090-hub/LokSaathi) | `Next.js 16` · `TypeScript` · `Orama` · `PWA` | Bilingual (Hindi/English), offline-first civic welfare PWA indexing 519 verified government schemes at `₹0` infra cost with deterministic eligibility rules, 32 fake-scheme redirects, Canvas PII blur & 139 Vitest tests. [**Live PWA**](https://lok-saathi.vercel.app) |
-| [**Spatial 3D Portfolio**](https://github.com/smukulsaini369090-hub/mukul-portfolio) | `Three.js` · `Tailwind` · `WebGL` | Interactive Spatial 3D portfolio featuring live Three.js backdrop, multi-accent CSS token switcher, and verified architecture proofs. [**Live Site**](https://mukul-portfolio-ruddy.vercel.app) |
-| [**AI-CHATBOT**](https://github.com/smukulsaini369090-hub/AI-CHATBOT) | `Python` · `Streamlit` · `Gemini SDK` | Lightweight interactive web-based conversational assistant built with Python, Streamlit, and Google GenAI SDK with custom glass UI and search grounding. [**Live Demo**](https://ai-chatbot-gxfjubgh8wlywvyua6turi.streamlit.app/) |
+| [**mukul-portfolio**](https://github.com/smukulsaini369090-hub/mukul-portfolio) | `Three.js` · `Tailwind` · `WebGL` | Interactive Spatial 3D portfolio featuring live Three.js backdrop, multi-accent CSS token switcher, and live GitHub release hydration. [**Live Site**](https://mukul-portfolio-ruddy.vercel.app) |
+| [**skye-weather-website**](https://github.com/smukulsaini369090-hub/skye-weather-website) | `Leaflet` · `RainViewer` · `Chart.js` | Zero-backend spatial weather & air-quality dashboard combining Open-Meteo telemetry, live Doppler radar overlays, and condition-reactive sky gradients. [**Live App**](https://skye-weather-website.vercel.app) |
+| [**AI-CHATBOT**](https://github.com/smukulsaini369090-hub/AI-CHATBOT) | `Python` · `Streamlit` · `Gemini SDK` | Multimodal conversational AI workspace (`Nexus AI 3D`) with streaming responses, Google Search grounding, persona switcher, and 5-model failover. [**Live Demo**](https://ai-chatbot-gxfjubgh8wlywvyua6turi.streamlit.app/) |
+| [**SNAKE_GAME**](https://github.com/smukulsaini369090-hub/SNAKE_GAME) | `HTML5 Canvas` · `Web Audio API` | Single-file 60fps arcade engine (`NEON VIPER: OVERDRIVE v4.0`) with reactive spring grid, boss combat, Rival AI, and procedural Web Audio SFX. [**Play Live**](https://snakegame-virid-two.vercel.app) |
+
+---
+
+### Architecture & Directory Tree (Profile Automation)
+
+```text
+smukulsaini369090-hub/
+├── .github/
+│   ├── scripts/
+│   │   └── generate_profile_cards.py   # Stdlib Python GraphQL SVG generator (github-stats.svg, top-langs.svg)
+│   └── workflows/
+│       └── snake.yml                   # Daily cron + push GitHub Action deploying SVGs & snake to `output` branch
+├── assets/
+│   ├── profile-header.svg              # Self-hosted animated top wave SVG banner
+│   └── profile-footer.svg              # Self-hosted animated footer wave SVG
+├── README.md                           # Human profile showcase & AI repository directory
+├── llms.txt                            # llmstxt.org master index linking all 8 projects + setup commands
+└── .gitignore                          # Excludes generated build/profile-dist SVG outputs, .env, and OS caches
+```
+
+### Prerequisites & OS Setup (Local Stats Card Testing)
+
+- **Prerequisites:** Python **3.10+** (zero third-party pip dependencies required; `generate_profile_cards.py` uses Python stdlib only) + a GitHub Personal Access Token (`GITHUB_TOKEN` with `read:user` / public repo access).
+
+#### Windows (PowerShell)
+```powershell
+git clone https://github.com/smukulsaini369090-hub/smukulsaini369090-hub.git
+cd smukulsaini369090-hub
+
+$env:GITHUB_TOKEN = "ghp_your_token_here"
+python .github\scripts\generate_profile_cards.py --username smukulsaini369090-hub --display-name "Mukul Saini" --out-dir profile-dist
+```
+
+#### Linux / macOS (Bash / Zsh)
+```bash
+git clone https://github.com/smukulsaini369090-hub/smukulsaini369090-hub.git
+cd smukulsaini369090-hub
+
+export GITHUB_TOKEN="ghp_your_token_here"
+python3 .github/scripts/generate_profile_cards.py --username smukulsaini369090-hub --display-name "Mukul Saini" --out-dir profile-dist
+```
+
+### Configuration & Troubleshooting
+- **Automated Deployment (`snake.yml`):** Runs daily at `00:00 UTC` (`cron: "0 0 * * *"`), on pushes to `main`, or manually via `workflow_dispatch`. Uses `Platane/snk@v3` + `.github/scripts/generate_profile_cards.py` and pushes outputs to the dedicated `output` branch via `crazy-max/ghaction-github-pages@v4`.
+- **`GITHUB_TOKEN environment variable is required`:** Set `$env:GITHUB_TOKEN` (Windows) or `export GITHUB_TOKEN` (Linux/macOS) before running the script locally; never commit tokens into files.
+- **Stats SVGs look stale on profile:** Check the **Actions** tab for the latest `Generate Contribution Snake` workflow run and verify the `output` branch updated cleanly.
 
 ---
 
