@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="72" viewBox="0 0 1200 72" role="img" aria-label="Profile footer">
+  <rect x="0.75" y="0.75" width="1198.5" height="70.5" rx="16" fill="#f6f8fb" stroke="#0f172a" stroke-opacity="0.09" stroke-width="1.5" />
+  <text x="32" y="40" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="12" fill="#475569">github.com/smukulsaini369090-hub</text>
+  <text x="1168" y="40" text-anchor="end" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="12" fill="#1d4ed8">Auto-synced daily via GitHub GraphQL Actions</text>
+</svg>
