@@ -1,106 +1,73 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" role="img" aria-label="Animated Profile Header - Hey, I'm Mukul Saini">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="224" viewBox="0 0 1200 224" role="img" aria-label="Mukul Saini — AI Systems Engineer and Voice/Edge Architect">
   <defs>
-    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0d1117" />
-      <stop offset="52%" stop-color="#131c2e" />
-      <stop offset="100%" stop-color="#16324f" />
-    </linearGradient>
-    <linearGradient id="waveBack" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#1f2937" stop-opacity="0.55" />
-      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.22" />
-      <stop offset="100%" stop-color="#818cf8" stop-opacity="0.30" />
-    </linearGradient>
-    <linearGradient id="waveFront" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.32" />
-      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.48" />
-      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0.36" />
-    </linearGradient>
-    <radialGradient id="topGlow" cx="50%" cy="38%" r="55%">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22" />
-      <stop offset="60%" stop-color="#818cf8" stop-opacity="0.08" />
-      <stop offset="100%" stop-color="#0d1117" stop-opacity="0" />
+    <radialGradient id="ambient" cx="50%" cy="0%" r="72%">
+      <stop offset="0%" stop-color="#2563eb" stop-opacity="0.22" />
+      <stop offset="55%" stop-color="#0ea5e9" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#0b0d12" stop-opacity="0" />
     </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.032" stroke-width="1" />
+    </pattern>
     <clipPath id="cardClip">
-      <rect x="0" y="0" width="1200" height="220" rx="14" />
+      <rect x="0" y="0" width="1200" height="224" rx="20" />
     </clipPath>
     <style>
-      .title {
-        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Ubuntu, sans-serif;
-        font-size: 44px;
-        font-weight: 800;
-        fill: #f8fafc;
-        letter-spacing: -0.5px;
-      }
-      .subtitle {
-        font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
-        font-size: 17px;
-        font-weight: 500;
-        fill: #cbd5e1;
-      }
-      .accent {
-        fill: #38bdf8;
-      }
-      .wave1 {
-        animation: driftWave1 9s ease-in-out infinite alternate;
-      }
-      .wave2 {
-        animation: driftWave2 6.5s ease-in-out infinite alternate;
-      }
-      .bar1 { animation: eqPulse 1.4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
-      .bar2 { animation: eqPulse 1.1s ease-in-out 0.2s infinite; transform-box: fill-box; transform-origin: center; }
-      .bar3 { animation: eqPulse 1.3s ease-in-out 0.4s infinite; transform-box: fill-box; transform-origin: center; }
-      .fadeTitle { animation: fadeUp 0.9s ease-out both; }
-      .fadeSub { animation: fadeUp 1.2s ease-out both; }
-      @keyframes driftWave1 {
-        from { transform: translateX(0px); }
-        to { transform: translateX(-140px); }
-      }
-      @keyframes driftWave2 {
-        from { transform: translateX(-90px); }
-        to { transform: translateX(40px); }
-      }
-      @keyframes eqPulse {
-        0%, 100% { transform: scaleY(0.55); opacity: 0.65; }
-        50% { transform: scaleY(1.15); opacity: 1.0; }
-      }
+      .eyebrow { font: 600 11px "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace; fill: #6ea8ff; letter-spacing: 0.08em; }
+      .title { font: 700 44px -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif; fill: #f4f6fa; letter-spacing: -0.03em; }
+      .sub { font: 400 16px -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif; fill: #b4bcd0; }
+      .pillText { font: 500 12px "SFMono-Regular", Consolas, Menlo, monospace; fill: #cbd5e1; }
+      .dot { fill: #4ade80; }
+      .fadeIn { animation: fadeUp 0.55s cubic-bezier(0.16, 1, 0.3, 1) both; }
       @keyframes fadeUp {
-        from { opacity: 0; transform: translateY(8px); }
+        from { opacity: 0; transform: translateY(6px); }
         to { opacity: 1; transform: translateY(0); }
       }
       @media (prefers-reduced-motion: reduce) {
-        .wave1, .wave2, .bar1, .bar2, .bar3, .fadeTitle, .fadeSub {
-          animation: none;
-        }
+        .fadeIn { animation: none; }
       }
     </style>
   </defs>
 
   <g clip-path="url(#cardClip)">
-    <rect x="0" y="0" width="1200" height="220" fill="url(#bgGrad)" />
-    <ellipse cx="600" cy="82" rx="460" ry="110" fill="url(#topGlow)" />
+    <rect width="1200" height="224" fill="#0b0d12" />
+    <rect width="1200" height="224" fill="url(#ambient)" />
+    <rect width="1200" height="224" fill="url(#grid)" />
 
-    <path class="wave1" fill="url(#waveBack)" d="M0,148 C180,108 320,188 520,148 C720,108 880,188 1080,146 C1220,118 1300,152 1400,142 L1400,230 L0,230 Z" />
-    <path class="wave2" fill="url(#waveFront)" d="M-80,164 C140,202 300,126 520,166 C740,204 910,128 1120,164 C1240,184 1340,154 1420,166 L1420,230 L-80,230 Z" />
+    <line x1="24" y1="1.2" x2="1176" y2="1.2" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1" />
+    <rect x="0.75" y="0.75" width="1198.5" height="222.5" rx="19.5" fill="none" stroke="#ffffff" stroke-opacity="0.09" stroke-width="1.5" />
 
-    <!-- Subtle acoustic equalizer motif left & right -->
-    <g fill="#38bdf8">
-      <rect class="bar1" x="150" y="72" width="5" height="26" rx="2.5" />
-      <rect class="bar2" x="163" y="62" width="5" height="46" rx="2.5" />
-      <rect class="bar3" x="176" y="70" width="5" height="30" rx="2.5" />
-      <rect class="bar3" x="1019" y="70" width="5" height="30" rx="2.5" />
-      <rect class="bar2" x="1032" y="62" width="5" height="46" rx="2.5" />
-      <rect class="bar1" x="1045" y="72" width="5" height="26" rx="2.5" />
+    <g class="fadeIn">
+      <rect x="44" y="34" width="212" height="26" rx="13" fill="#131722" stroke="#ffffff" stroke-opacity="0.10" />
+      <circle cx="59" cy="47" r="3.5" class="dot" />
+      <text x="70" y="51" class="eyebrow">SMUKULSAINI369090-HUB</text>
+
+      <text x="44" y="108" class="title">Mukul Saini</text>
+      <text x="44" y="142" class="sub">AI Systems Engineer  &#183;  Voice OS &amp; MCP  &#183;  Android RPA  &#183;  Local-First Pipelines</text>
+
+      <g transform="translate(44, 166)">
+        <rect x="0" y="0" width="128" height="28" rx="8" fill="#151924" stroke="#ffffff" stroke-opacity="0.09" />
+        <text x="64" y="18" text-anchor="middle" class="pillText">Python / FastAPI</text>
+
+        <rect x="138" y="0" width="136" height="28" rx="8" fill="#151924" stroke="#ffffff" stroke-opacity="0.09" />
+        <text x="206" y="18" text-anchor="middle" class="pillText">Kotlin / Compose</text>
+
+        <rect x="284" y="0" width="144" height="28" rx="8" fill="#151924" stroke="#ffffff" stroke-opacity="0.09" />
+        <text x="356" y="18" text-anchor="middle" class="pillText">Next.js / TypeScript</text>
+
+        <rect x="438" y="0" width="132" height="28" rx="8" fill="#151924" stroke="#ffffff" stroke-opacity="0.09" />
+        <text x="504" y="18" text-anchor="middle" class="pillText">CUDA / ONNX / MCP</text>
+      </g>
+
+      <g transform="translate(970, 34)">
+        <rect x="0" y="0" width="186" height="156" rx="16" fill="#121620" stroke="#ffffff" stroke-opacity="0.09" />
+        <line x1="16" y1="1.2" x2="170" y2="1.2" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1" />
+        <text x="20" y="30" class="eyebrow">LATEST FLAGSHIP</text>
+        <text x="20" y="58" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="700" fill="#f4f6fa">OMNI-VOICE</text>
+        <text x="20" y="78" font-family="'SFMono-Regular', Consolas, monospace" font-size="12" fill="#6ea8ff">v2.12.0 Release</text>
+        <line x1="20" y1="96" x2="166" y2="96" stroke="#ffffff" stroke-opacity="0.08" />
+        <text x="20" y="118" font-family="'SFMono-Regular', Consolas, monospace" font-size="11" fill="#94a3b8">Delhi, India</text>
+        <text x="20" y="136" font-family="'SFMono-Regular', Consolas, monospace" font-size="11" fill="#94a3b8">10 Public Repos</text>
+      </g>
     </g>
-
-    <g class="fadeTitle">
-      <text x="600" y="92" text-anchor="middle" dominant-baseline="middle" class="title">Hey, I&#39;m Mukul Saini</text>
-    </g>
-    <g class="fadeSub">
-      <text x="600" y="136" text-anchor="middle" dominant-baseline="middle" class="subtitle">
-        Python <tspan class="accent">&#x2022;</tspan> AI &amp; Voice Systems <tspan class="accent">&#x2022;</tspan> Data Science <tspan class="accent">&#x2022;</tspan> Full-Stack Web
-      </text>
-    </g>
-
-    <rect x="0.5" y="0.5" width="1199" height="219" rx="14" fill="none" stroke="#1e293b" stroke-width="1" />
   </g>
 </svg>

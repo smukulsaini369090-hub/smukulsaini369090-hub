@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="224" viewBox="0 0 1200 224" role="img" aria-label="Mukul Saini — AI Systems Engineer and Voice/Edge Architect">
+  <defs>
+    <radialGradient id="ambient" cx="50%" cy="0%" r="72%">
+      <stop offset="0%" stop-color="#2563eb" stop-opacity="0.22" />
+      <stop offset="55%" stop-color="#0ea5e9" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#0b0d12" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.032" stroke-width="1" />
+    </pattern>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="1200" height="224" rx="20" />
+    </clipPath>
+    <style>
+      .eyebrow { font: 600 11px "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace; fill: #6ea8ff; letter-spacing: 0.08em; }
+      .title { font: 700 44px -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif; fill: #f4f6fa; letter-spacing: -0.03em; }
+      .sub { font: 400 16px -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif; fill: #b4bcd0; }
+      .pillText { font: 500 12px "SFMono-Regular", Consolas, Menlo, monospace; fill: #cbd5e1; }
+      .dot { fill: #4ade80; }
+      .fadeIn { animation: fadeUp 0.55s cubic-bezier(0.16, 1, 0.3, 1) both; }
+      @keyframes fadeUp {
+        from { opacity: 0; transform: translateY(6px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .fadeIn { animation: none; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="1200" height="224" fill="#0b0d12" />
+    <rect width="1200" height="224" fill="url(#ambient)" />
+    <rect width="1200" height="224" fill="url(#grid)" />
+
+    <!-- Specular hairline top highlight -->
+    <line x1="24" y1="1.2" x2="1176" y2="1.2" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1" />
+    <rect x="0.75" y="0.75" width="1198.5" height="222.5" rx="19.5" fill="none" stroke="#ffffff" stroke-opacity="0.09" stroke-width="1.5" />
+
+    <g class="fadeIn">
+      <!-- Top status chip -->
+      <rect x="44" y="34" width="212" height="26" rx="13" fill="#131722" stroke="#ffffff" stroke-opacity="0.10" />
+      <circle cx="59" cy="47" r="3.5" class="dot" />
+      <text x="70" y="51" class="eyebrow">SMUKULSAINI369090-HUB</text>
+
+      <!-- Main Title & Subtitle -->
+      <text x="44" y="108" class="title">Mukul Saini</text>
+      <text x="44" y="142" class="sub">AI Systems Engineer  &#183;  Voice OS &amp; MCP  &#183;  Android RPA  &#183;  Local-First Pipelines</text>
+
+      <!-- Clean domain chips (concentric radius inside card) -->
+      <g transform="translate(44, 166)">
+        <rect x="0" y="0" width="128" height="28" rx="8" fill="#151924" stroke="#ffffff" stroke-opacity="0.09" />
+        <text x="64" y="18" text-anchor="middle" class="pillText">Python / FastAPI</text>
+
+        <rect x="138" y="0" width="136" height="28" rx="8" fill="#151924" stroke="#ffffff" stroke-opacity="0.09" />
+        <text x="206" y="18" text-anchor="middle" class="pillText">Kotlin / Compose</text>
+
+        <rect x="284" y="0" width="144" height="28" rx="8" fill="#151924" stroke="#ffffff" stroke-opacity="0.09" />
+        <text x="356" y="18" text-anchor="middle" class="pillText">Next.js / TypeScript</text>
+
+        <rect x="438" y="0" width="132" height="28" rx="8" fill="#151924" stroke="#ffffff" stroke-opacity="0.09" />
+        <text x="504" y="18" text-anchor="middle" class="pillText">CUDA / ONNX / MCP</text>
+      </g>
+
+      <!-- Right subtle architectural coordinate badge -->
+      <g transform="translate(970, 34)">
+        <rect x="0" y="0" width="186" height="156" rx="16" fill="#121620" stroke="#ffffff" stroke-opacity="0.09" />
+        <line x1="16" y1="1.2" x2="170" y2="1.2" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1" />
+        <text x="20" y="30" class="eyebrow">LATEST FLAGSHIP</text>
+        <text x="20" y="58" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="700" fill="#f4f6fa">OMNI-VOICE</text>
+        <text x="20" y="78" font-family="'SFMono-Regular', Consolas, monospace" font-size="12" fill="#6ea8ff">v2.12.0 Release</text>
+        <line x1="20" y1="96" x2="166" y2="96" stroke="#ffffff" stroke-opacity="0.08" />
+        <text x="20" y="118" font-family="'SFMono-Regular', Consolas, monospace" font-size="11" fill="#94a3b8">Delhi, India</text>
+        <text x="20" y="136" font-family="'SFMono-Regular', Consolas, monospace" font-size="11" fill="#94a3b8">10 Public Repos</text>
+      </g>
+    </g>
+  </g>
+</svg>
